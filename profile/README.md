@@ -1,5 +1,7 @@
 # ☢️ AtomicCapy
 
+**🇺🇸 English** | [🇧🇷 Português](./README.pt-BR.md)
+
 ### Independent game studio and unregulated nuclear activities.*
 
 We're two Brazilian programmers who decided to start a game studio. Nobody tried to stop us.
