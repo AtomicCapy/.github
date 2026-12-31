@@ -1,5 +1,5 @@
 # ☢️ AtomicCapy
-
+[🇺🇸 English](./README.md) | **🇧🇷 Português**
 ### Estúdio independente de jogos e atividades nucleares não regulamentadas.*
 
 Somos dois programadores brasileiros que resolveram fundar um estúdio de jogos. Ninguém tentou nos impedir.
