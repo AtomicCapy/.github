@@ -1,41 +1,41 @@
 # ☢️ AtomicCapy
 
-### Estúdio independente de jogos e atividades nucleares não regulamentadas.*
+### Independent game studio and unregulated nuclear activities.*
 
-Somos dois programadores brasileiros que resolveram fundar um estúdio de jogos. Ninguém tentou nos impedir.
+We're two Brazilian programmers who decided to start a game studio. Nobody tried to stop us.
 
-Gostamos de jogos, programação, capivaras e de mexer em coisas que estavam funcionando perfeitamente cinco minutos atrás.
+We like games, programming, capybaras, and messing with things that worked perfectly five minutes ago.
 
-A ideia é fazer jogos que a gente gostaria de jogar e, com alguma sorte, encontrar outras pessoas com o mesmo gosto duvidoso.
+We're here to make games we'd actually want to play and hopefully find other people with equally questionable taste.
 
-## 🧪 O que fazemos?
+## 🧪 What do we do?
 
-- Jogos independentes.
-- Experimentos com mecânicas e tecnologias.
-- Código que funciona por motivos ainda desconhecidos.
-- Simulações físicas que eventualmente respeitam a física.
-- Reuniões entre duas pessoas que poderiam ter sido um commit.
+- Indie games.
+- Experiments with game mechanics and technology.
+- Code that works for reasons yet to be understood.
+- Physics simulations that occasionally obey physics.
+- Two-person meetings that could have been a commit.
 
-## 🦫 Nossa filosofia
+## 🦫 Our philosophy
 
-A capivara é um animal pacífico, sociável e aparentemente indiferente aos problemas do mundo.
+Capybaras are peaceful, social animals that seem largely unbothered by the world's problems.
 
-Nós queremos ser assim.
+We aspire to be like them.
 
-O problema é que escolhemos trabalhar com desenvolvimento de jogos.
+Unfortunately, we chose game development.
 
-## ☢️ Estado operacional
+## ☢️ Operational status
 
-- Reator: ligado.
-- Equipe: 2 humanos.
-- Capivaras contratadas: 0.
-- Orçamento nuclear: insuficiente.
-- Bugs: nativos do ambiente.
-- Previsão de normalidade: indisponível.
+- Reactor: online.
+- Crew: 2 humans.
+- Employed capybaras: 0.
+- Nuclear budget: insufficient.
+- Bugs: native wildlife.
+- Estimated return to normal: unavailable.
 
-## 🎮 Nossos projetos
+## 🎮 Our projects
 
-Estamos trabalhando nisso. O GitHub sabe mais do que deveria.
+We're working on it. GitHub knows too much.
 
 ---
 
@@ -43,4 +43,4 @@ Estamos trabalhando nisso. O GitHub sabe mais do que deveria.
 
 *Making games. Breaking things. Staying chill.*
 
-\* Não possuímos um reator nuclear. O orçamento não permitiu.
+\* We do not own a nuclear reactor. It wasn't in the budget.
