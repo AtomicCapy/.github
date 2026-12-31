@@ -1,53 +1,46 @@
-☢️ AtomicCapy
+# ☢️ AtomicCapy
 
-Independent game studio and unregulated nuclear activities.*
+### Estúdio independente de jogos e atividades nucleares não regulamentadas.*
 
-We're two Brazilian programmers who decided to start a game studio. Nobody tried to stop us.
+Somos dois programadores brasileiros que resolveram fundar um estúdio de jogos. Ninguém tentou nos impedir.
 
-We like games, programming, capybaras, and messing with things that worked perfectly five minutes ago.
+Gostamos de jogos, programação, capivaras e de mexer em coisas que estavam funcionando perfeitamente cinco minutos atrás.
 
-We're here to make games we'd actually want to play and hopefully find other people with equally questionable taste.
+A ideia é fazer jogos que a gente gostaria de jogar e, com alguma sorte, encontrar outras pessoas com o mesmo gosto duvidoso.
 
-🧪 What do we do?
+## 🧪 O que fazemos?
 
-Indie games.
+- Jogos independentes.
+- Experimentos com mecânicas e tecnologias.
+- Código que funciona por motivos ainda desconhecidos.
+- Simulações físicas que eventualmente respeitam a física.
+- Reuniões entre duas pessoas que poderiam ter sido um commit.
 
-Experiments with game mechanics and technology.
+## 🦫 Nossa filosofia
 
-Code that works for reasons yet to be understood.
+A capivara é um animal pacífico, sociável e aparentemente indiferente aos problemas do mundo.
 
-Physics simulations that occasionally obey physics.
+Nós queremos ser assim.
 
-Two-person meetings that could have been a commit.
+O problema é que escolhemos trabalhar com desenvolvimento de jogos.
 
-🦫 Our philosophy
+## ☢️ Estado operacional
 
-Capybaras are peaceful, social animals that seem largely unbothered by the world's problems.
+- Reator: ligado.
+- Equipe: 2 humanos.
+- Capivaras contratadas: 0.
+- Orçamento nuclear: insuficiente.
+- Bugs: nativos do ambiente.
+- Previsão de normalidade: indisponível.
 
-We aspire to be like them.
+## 🎮 Nossos projetos
 
-Unfortunately, we chose game development.
+Estamos trabalhando nisso. O GitHub sabe mais do que deveria.
 
-☢️ Operational status
+---
 
-Reactor: online.
+**AtomicCapy | Brazilian Indie Game Studio**
 
-Crew: 2 humans.
+*Making games. Breaking things. Staying chill.*
 
-Employed capybaras: 0.
-
-Nuclear budget: insufficient.
-
-Bugs: native wildlife.
-
-Estimated return to normal: unavailable.
-
-🎮 Our projects
-
-We're working on it. GitHub knows too much.
-
-AtomicCapy | Brazilian Indie Game Studio
-
-Making games. Breaking things. Staying chill.
-
-* We do not own a nuclear reactor. It wasn't in the budget.
+\* Não possuímos um reator nuclear. O orçamento não permitiu.
